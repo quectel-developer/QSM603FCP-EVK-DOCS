@@ -111,6 +111,7 @@ QSM603 系列开发主要需要以下软件资源：
 > [!NOTE]
 >
 > 完整烧录流程及常见问题请参考
+>
 > Ubuntu:[《Quectel_QSM603FCP_Ubuntu_编译&烧录指导》](./files/Quectel_QSM603FCP_Ubuntu_编译&烧录指导_V1.0.0_Preliminary_20261026.pdf)。
 >
 > Linux:[《Quectel_QSM603FCP_Linux_编译&烧录指导》](./files/Quectel_QSM603FCP_Linux_编译&烧录指导_V1.0.0_Preliminary_20261116.pdf)。
