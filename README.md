@@ -108,13 +108,6 @@ QSM603 系列开发主要需要以下软件资源：
 >
 > 烧录会覆盖板卡现有镜像，操作前请确认已备份必要数据。
 
-> [!NOTE]
->
-> 完整烧录流程及常见问题请参考
->
-> Ubuntu:[《Quectel_QSM603FCP_Ubuntu_编译&烧录指导》](./files/Quectel_QSM603FCP_Ubuntu_编译&烧录指导_V1.0.0_Preliminary_20261026.pdf)。
->
-> Linux:[《Quectel_QSM603FCP_Linux_编译&烧录指导》](./files/Quectel_QSM603FCP_Linux_编译&烧录指导_V1.0.0_Preliminary_20261116.pdf)。
 ### Windows 环境烧录
 
 #### 步骤 1：安装烧录工具
@@ -176,7 +169,6 @@ QSM603FCP EVK 提供外设、摄像头、传感器、音频、多媒体等功能
 | 🎯 如果你想…… | 📖 推荐查看 | 适用内容 |
 | --- | --- | --- |
 | 👆 了解系统使用与常用操作 | [《Quectel_QSM603FCP_Ubuntu_软件用户手册》](./files/Quectel_QSM603FCP_Ubuntu_软件用户手册_V1.0.0_Preliminary_20261008.pdf)  [《Quectel_QSM603FCP_Linux_软件用户手册》](./files/Quectel_QSM603FCP_Linux_软件用户手册_V1.0.0_Preliminary_20261116.pdf)| 系统登录、调试串口、adb、存储及常用命令 |
-| 🚀 烧录系统镜像 | [《Quectel_QSM603FCP_Ubuntu_编译&烧录指导》](./files/Quectel_QSM603FCP_Ubuntu_编译&烧录指导_V1.0.0_Preliminary_20261026.pdf) [《Quectel_QSM603FCP_Linux_编译&烧录指导》](./files/Quectel_QSM603FCP_Linux_编译&烧录指导_V1.0.0_Preliminary_20261116.pdf) | 镜像烧录、系统启动及常见问题 |
 | 🔌 开发通用外设 | [《Quectel_QSM603FCP_Ubuntu_外设驱动_开发指导》](./files/Quectel_QSM603FCP_Ubuntu_外设驱动_开发指导_V1.0.0_Preliminary_20261014.pdf) [《Quectel_QSM603FCP_Linux_外设驱动_开发指导》](files/Quectel_QSM603FCP_Linux_外设驱动_开发指导_V1.0.0_Preliminary_20261116.pdf) | GPIO、I2C、SPI、UART、USB、Ethernet、CAN |
 | 📷 开发 Camera | [《Quectel_QSM603FCP_Ubuntu_摄像头驱动_开发指导》](./files/Quectel_QSM603FCP_Ubuntu_摄像头驱动_开发指导_V1.0.0_Preliminary_20261019.pdf) [《Quectel_QSM603FCP_Linux_摄像头驱动_开发指导》](./files/Quectel_QSM603FCP_Linux_摄像头驱动_开发指导_V1.0.0_Preliminary_20261117.pdf) | 摄像头驱动、Device Tree 及调试 |
 | 🎛️ 开发传感器 | [《Quectel_QSM603FCP_Ubuntu_传感器驱动_开发指导》](./files/Quectel_QSM603FCP_Ubuntu_传感器驱动_开发指导_V1.0.0_Preliminary_20261021.pdf) [《Quectel_QSM603FCP_Linux_传感器驱动_开发指导》](./files/Quectel_QSM603FCP_Linux_传感器驱动_开发指导_V1.0.0_Preliminary_20261117.pdf) | 加速度计、陀螺仪等传感器驱动 |
