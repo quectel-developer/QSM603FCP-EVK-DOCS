@@ -1,0 +1,1 @@
+aarch64-linux-gnu-g++ "CMakeFiles/yolov8-sample.dir/sample.cpp.o" -o yolov8-sample   -L/home/workshop/MTK_NERONSDK/Demo-C++/Linux/yolov8/3rdparty/opencv_420/lib/aarch64_Linux  -Wl,-rpath,/home/workshop/MTK_NERONSDK/Demo-C++/Linux/yolov8/3rdparty/opencv_420/lib/aarch64_Linux: -ldl -lopencv_world

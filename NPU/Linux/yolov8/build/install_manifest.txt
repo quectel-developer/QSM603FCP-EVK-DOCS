@@ -1,0 +1,4 @@
+/home/workshop/MTK_NERONSDK/Demo-C++/Linux/yolov8/build/../install/yolov8/yolov8-sample
+/home/workshop/MTK_NERONSDK/Demo-C++/Linux/yolov8/build/../install/yolov8/yolov8n_linux.dla
+/home/workshop/MTK_NERONSDK/Demo-C++/Linux/yolov8/build/../install/yolov8/libopencv_world.so
+/home/workshop/MTK_NERONSDK/Demo-C++/Linux/yolov8/build/../install/yolov8/bus.jpg

@@ -1,0 +1,4 @@
+# OpenCV world 库（约 103 MB）超过 GitHub 单文件 100 MB 限制，
+# 不纳入 git，改由 GitHub Release 提供：
+# https://github.com/quectel-developer/QSM603FCP-EVK-DOCS/releases/tag/opencv-4.2.0-aarch64
+libopencv_world.so

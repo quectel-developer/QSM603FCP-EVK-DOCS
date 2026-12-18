@@ -1,0 +1,7 @@
+/home/workshop/MTK_NERONSDK/Demo-C++/Linux/yolov8/build/CMakeFiles/yolov8-sample.dir
+/home/workshop/MTK_NERONSDK/Demo-C++/Linux/yolov8/build/CMakeFiles/edit_cache.dir
+/home/workshop/MTK_NERONSDK/Demo-C++/Linux/yolov8/build/CMakeFiles/rebuild_cache.dir
+/home/workshop/MTK_NERONSDK/Demo-C++/Linux/yolov8/build/CMakeFiles/list_install_components.dir
+/home/workshop/MTK_NERONSDK/Demo-C++/Linux/yolov8/build/CMakeFiles/install.dir
+/home/workshop/MTK_NERONSDK/Demo-C++/Linux/yolov8/build/CMakeFiles/install/local.dir
+/home/workshop/MTK_NERONSDK/Demo-C++/Linux/yolov8/build/CMakeFiles/install/strip.dir

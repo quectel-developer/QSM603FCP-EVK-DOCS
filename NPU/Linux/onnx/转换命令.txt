@@ -1,0 +1,11 @@
+## 量化
+mtk_onnx_converter --input_model_file yolov8n.onnx --output_file ./yolov8n_q.tflite --quantize True --calibration_data_dir ./img_npy --input_value_ranges=0,1
+
+ncc-tflite --arch=mdla5.3 yolov8n_q.tflite -o yolov8n_q_linux.dla --relax-fp32 --opt=3
+
+ncc-tflite --arch=mdla5.3,edma3.6 yolov8n_q.tflite -o yolov8n_q_linux.dla --relax-fp32 --opt=3
+
+## 非量化
+mtk_onnx_converter --input_model_file yolov8n.onnx --output_file yolov8n.tflite --quantize False --input_value_ranges=0,1
+
+ncc-tflite --arch=mdla5.3,edma3.6 yolov8n.tflite -o yolov8n_linux.dla --relax-fp32 --opt=3

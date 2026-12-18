@@ -1,0 +1,42 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="Pillow" />
+          <option value="gdown" />
+          <option value="gitpython" />
+          <option value="huggingface_hub" />
+          <option value="ipython" />
+          <option value="numpy" />
+          <option value="onnx" />
+          <option value="onnxruntime" />
+          <option value="opencv-python" />
+          <option value="pandas" />
+          <option value="prettytable" />
+          <option value="requests_toolbelt" />
+          <option value="schema" />
+          <option value="torch" />
+          <option value="tabulate" />
+          <option value="torchvision" />
+          <option value="typing-extensions" />
+          <option value="tqdm" />
+          <option value="qai_hub" />
+          <option value="datasets" />
+          <option value="ruamel-yaml" />
+          <option value="filelock" />
+          <option value="pydantic" />
+          <option value="pydantic_yaml" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyStubPackagesAdvertiser" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="pandas" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
