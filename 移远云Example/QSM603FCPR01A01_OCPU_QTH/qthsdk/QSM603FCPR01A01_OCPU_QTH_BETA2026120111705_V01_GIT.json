@@ -1,0 +1,99 @@
+{
+	"CONFIG_FILE": 
+	{
+		"OC": "QSM603FCP",
+		"ATI": "QSM603FCPR01A01_OCPU_QTH_BETA2026120111705",
+		"V": "V01",
+		"PW": "QSM603FCP_OC",
+		"SDK_CFG": "./config/config_public_mixwifi_open.mk",
+		"MODPATH": "../../qthsdk-module/qthsdk-module-lte-linux",
+		"CC": "aarch64-linux-gnu-gcc"
+	},
+	"SDK_CFG": {
+  "CONFIG_BUILD_SDK_APITYPE": "0",
+  "CONFIG_BUILD_SDK_CLOUDTYPE": "MIX",
+  "CONFIG_BUILD_SDK_FILENAMEA": "qth_config.bin",
+  "CONFIG_BUILD_SDK_FILENAMEB": "qth_config_BAK.bin",
+  "CONFIG_BUILD_SDK_FILESYSTEM": "1",
+  "CONFIG_BUILD_SDK_OPENSOURCE": "0",
+  "CONFIG_CLOUD_ENABLE_ADAPTER": "1",
+  "CONFIG_CLOUD_ENABLE_AICHAT": "0",
+  "CONFIG_CLOUD_ENABLE_BLE": "1",
+  "CONFIG_CLOUD_ENABLE_BLE_CONTROL": "1",
+  "CONFIG_CLOUD_ENABLE_BOOTSTRAP": "1",
+  "CONFIG_CLOUD_ENABLE_DMPBIND": "1",
+  "CONFIG_CLOUD_ENABLE_DMPCONN": "1",
+  "CONFIG_CLOUD_ENABLE_DMPDESIRED": "1",
+  "CONFIG_CLOUD_ENABLE_DMPFOTA": "1",
+  "CONFIG_CLOUD_ENABLE_DMPLOC": "1",
+  "CONFIG_CLOUD_ENABLE_DMPMGR": "1",
+  "CONFIG_CLOUD_ENABLE_DMPNOTIFY": "1",
+  "CONFIG_CLOUD_ENABLE_DMPNTP": "1",
+  "CONFIG_CLOUD_ENABLE_DMPOTA": "1",
+  "CONFIG_CLOUD_ENABLE_DMPOTA_HTTP": "1",
+  "CONFIG_CLOUD_ENABLE_DMPRRPC": "0",
+  "CONFIG_CLOUD_ENABLE_DMPSET": "1",
+  "CONFIG_CLOUD_ENABLE_DMPSHADOW": "0",
+  "CONFIG_CLOUD_ENABLE_DMPSOTA": "1",
+  "CONFIG_CLOUD_ENABLE_DMPTYPE": "1",
+  "CONFIG_CLOUD_ENABLE_DMPUSERSYNC": "1",
+  "CONFIG_CLOUD_ENABLE_DMPUSRTOPIC": "0",
+  "CONFIG_CLOUD_ENABLE_ETH": "0",
+  "CONFIG_CLOUD_ENABLE_GATEWAY": "0",
+  "CONFIG_CLOUD_ENABLE_INFO": "1",
+  "CONFIG_CLOUD_ENABLE_IPCACHE": "1",
+  "CONFIG_CLOUD_ENABLE_LAN_CONTROL": "0",
+  "CONFIG_CLOUD_ENABLE_LOGPASSREPORT": "0",
+  "CONFIG_CLOUD_ENABLE_LTE": "0",
+  "CONFIG_CLOUD_ENABLE_MATTER": "0",
+  "CONFIG_CLOUD_ENABLE_MODBUS": "0",
+  "CONFIG_CLOUD_ENABLE_NETWORK": "1",
+  "CONFIG_CLOUD_ENABLE_NETWORK_OPENSOURCE": "0",
+  "CONFIG_CLOUD_ENABLE_PRDTEST": "1",
+  "CONFIG_CLOUD_ENABLE_TRANS": "1",
+  "CONFIG_CLOUD_ENABLE_TSL": "1",
+  "CONFIG_CLOUD_ENABLE_TURNS_MORE_BINDING": "1",
+  "CONFIG_CLOUD_ENABLE_WIFI": "1",
+  "CONFIG_CLOUD_ENABLE_WIFI_CONFIG": "1",
+  "CONFIG_CLOUD_ENABLE_WIFI_SWITCH": "1",
+  "CONFIG_KERNEL_ENABLE_TLS": "1"
+},
+	"CODE": [
+	{
+		"repository": "../qthsdk-platform/qthsdk-platform-lte-linux",
+		"url": "http://gitlab.quectel.com:8108/device-access/qthsdk/qthsdk-platform/qthsdk-platform-lte-linux.git",
+		"commit_id": "10d078f8041231e7a23f546c55a769f7b45b54f5",
+		"branch_name": "feature_linux"
+	},
+	{
+		"repository": "../qthsdk-platform/qthsdk-platform-common",
+		"url": "http://gitlab.quectel.com:8108/device-access/qthsdk/qthsdk-platform/qthsdk-platform-common.git",
+		"commit_id": "1e5b681a12a8b0df03c3ed7cdc1d54b785c67e15",
+		"branch_name": "develop"
+	},
+	{
+		"repository": "../qthsdk-cloud",
+		"url": "http://gitlab.quectel.com:8108/device-access/qthsdk/qthsdk-cloud.git",
+		"commit_id": "8c4e6a3ba0667a7267ef3ffdcb73446a72e2c7f7",
+		"branch_name": "develop"
+	},
+	{
+		"repository": "../qthsdk-app/qthsdk-app-mix-oc",
+		"url": "http://gitlab.quectel.com:8108/device-access/qthsdk/qthsdk-app/qthsdk-app-mix-oc.git",
+		"commit_id": "2152f58384650130a8e0246fcf76a3c255af3911",
+		"branch_name": "develop"
+	},
+	{
+		"repository": "../qthsdk-module/qthsdk-module-lte-linux",
+		"url": "http://gitlab.quectel.com:8108/device-access/qthsdk/qthsdk-module/qthsdk-module-lte-linux.git",
+		"commit_id": "5b17b38af660e98ed8452b35d0d0c651b6e817a9",
+		"branch_name": "feature_linux"
+	},
+	{
+		"repository": "../qthsdk-kernel",
+		"url": "http://gitlab.quectel.com:8108/device-access/qthsdk/qthsdk-kernel.git",
+		"commit_id": "32358fadd2e92e77024c46625da1dde8067be986",
+		"branch_name": "develop"
+	}
+	]
+}

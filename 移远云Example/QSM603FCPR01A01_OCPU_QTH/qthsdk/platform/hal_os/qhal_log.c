@@ -1,0 +1,1 @@
+#include "qhal_log.h"

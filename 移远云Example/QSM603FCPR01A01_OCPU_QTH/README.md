@@ -1,0 +1,2 @@
+# qthsdk-module-lte-linux
+
